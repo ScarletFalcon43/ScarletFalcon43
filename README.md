@@ -1,16 +1,24 @@
-## Hi there 👋
+# Morning, I'm ScarletFalcon43
 
-<!--
-**ScarletFalcon43/ScarletFalcon43** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+QA engineer · Diving into Rust
 
-Here are some ideas to get you started:
+> Code and coffee. | Cloud engineer | Rust & Linux
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+**What are you working on right now?**
+Building a tool that scratches my own itch; Exploring distributed systems.
+
+**What do you work with?**
+`Rust & Linux` · `Python & Flask` · `Swift & iOS` · `JavaScript` · `Python, Go & Rust` · `Python & FastAPI` · `Python & Django`.
+
+**What do you do?**
+I'm a QA engineer. Lifelong learner. Based in Plovdiv.
+
+**What do you do outside of code?**
+Enjoys baking bread. Usually outside when the weather cooperates.
+
+**Which languages do you speak?**
+Learning Norwegian.
+
+---
+
+_There are only two hard things in computer science: cache invalidation and naming things. — Phil Karlton_
